@@ -1,6 +1,7 @@
 //Importaciones de los modulos 
 
 import { promedio } from "./js/app1.js";
+import { cajero } from "./js/app2.js";
 
 const continuar = true
 
@@ -19,7 +20,7 @@ while (continuar){
             break;
 
         case 2:
-            
+            cajero();
             break;
 
         case 3:
