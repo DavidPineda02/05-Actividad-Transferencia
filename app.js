@@ -1,0 +1,43 @@
+//Importaciones de los modulos 
+
+const continuar = true
+
+while (continuar){
+    let opcion = Number(prompt(`Digite la opcion del ejercicio que deseas: 
+        1. Reto 1 – Sistema de cálculo académico.
+        2. Reto 2 – Módulo de operaciones bancarias.
+        3. Reto 3 – Sistema de facturación.
+        4. Reto 4 – Análisis de números.
+        5. Reto 5 – Reto creativo.
+        0. Salir.`));
+
+    switch (opcion) {
+        case 1:
+            
+            break;
+
+        case 2:
+            
+            break;
+
+        case 3:
+            
+            break;
+
+        case 4:
+            
+            break;
+
+        case 5:
+            
+            break;
+
+        case 0:
+            alert("Gracias...");
+            continuar = false;
+            break;
+            
+        default:
+            alert("Opcion no valida. ingresa un numero entre 1 o 0");
+    }
+}
