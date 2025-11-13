@@ -1,5 +1,7 @@
 //Importaciones de los modulos 
 
+import { promedio } from "./js/app1.js";
+
 const continuar = true
 
 while (continuar){
@@ -13,7 +15,7 @@ while (continuar){
 
     switch (opcion) {
         case 1:
-            
+            promedio();
             break;
 
         case 2:
