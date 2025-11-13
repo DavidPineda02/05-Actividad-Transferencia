@@ -3,6 +3,7 @@
 import { promedio } from "./js/app1.js";
 import { cajero } from "./js/app2.js";
 import { factura } from "./js/app3.js";
+import { numeros } from "./js/app4.js";
 
 const continuar = true
 
@@ -29,7 +30,7 @@ while (continuar){
             break;
 
         case 4:
-            
+            numeros();
             break;
 
         case 5:
