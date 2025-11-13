@@ -4,6 +4,7 @@ import { promedio } from "./js/app1.js";
 import { cajero } from "./js/app2.js";
 import { factura } from "./js/app3.js";
 import { numeros } from "./js/app4.js";
+import { calculadora } from "./js/app5.js";
 
 const continuar = true
 
@@ -34,7 +35,7 @@ while (continuar){
             break;
 
         case 5:
-            
+            calculadora();
             break;
 
         case 0:
