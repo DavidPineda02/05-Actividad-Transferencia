@@ -9,7 +9,7 @@
 // comprensión de todos los temas de la guía.
 
 // Importamos las funciones suma, resta, multiplicacion, division, potencia y raizCuadrada desde el archivo Calculadora.js ubicado en la carpeta modulos
-import { suma, resta, multiplicacion, division, potencia, raizCuadrada } from "./modulos/Calculadora.js";
+import { suma, resta, multiplicacion, division, potencia, raizCuadrada } from "../modules/calculadora.js";
 
 export const calculadora = function(){
     // Inicializamos la variable continuar en true para controlar el ciclo
